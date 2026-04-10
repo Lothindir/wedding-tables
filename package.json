@@ -22,7 +22,7 @@
     "configstore": "^7.0.0",
     "figlet": "^1.7.0",
     "javascript-color-gradient": "^2.5.0",
-    "mathjs": "^13.1.1",
+    "mathjs": "^15.2.0",
     "minimist": "^1.2.8"
   },
   "type": "module"
